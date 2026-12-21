@@ -69,16 +69,12 @@ const OFFERINGS: { title: string; body: string }[] = [
 ];
 
 const STORY_PARAGRAPHS = [
-  "There are businesses built from market research, and there are businesses built from the moment a founder realizes she must create the support she once needed. Her Empire Era belongs to the second category.",
-  "After a season of depression, anxiety, job loss and financial uncertainty, Houston-based educator Abenaa Bailey, M.Ed., began building the resource she had searched for and could not find: a calm, professional, AI-powered place for women to rebuild a business — and a sense of authority — from wherever they are standing.",
+  "Her Empire Era was founded by Houston-based educator, entrepreneur and community advocate Abenaa Bailey, M.Ed., to make practical business guidance and AI-powered resources more accessible to women.",
+  "Drawing on more than two decades of experience in education and a commitment to leadership, community service and entrepreneurship, Bailey created a professional platform designed to help aspiring founders turn their ideas into actionable business plans.",
   "Today Her Empire Era pairs an AI concierge named Victoria with a growing library of prompts, funding research and step-by-step guidance, so a woman with an idea and an hour a day can move forward without hiring an agency or guessing what comes next.",
 ];
 
-const QUOTES = [
-  "I built the support I needed when I had nothing left but an idea.",
-  "Survival taught me strategy. Her Empire Era is what I did with it.",
-  "Your ideas still have value, and you are still allowed to begin again.",
-];
+const QUOTES = ["Your ideas still have value, and you are still allowed to begin again."];
 
 export function PressKitPage() {
   return (
@@ -303,7 +299,7 @@ export function PressKitPage() {
       {/* Quotes */}
       <section className="border-border/60 border-t">
         <div className="mx-auto w-full max-w-6xl px-5 py-14 md:px-10 md:py-20">
-          <p className="eyebrow eyebrow-blush">Quotes from the founder</p>
+          <p className="eyebrow eyebrow-blush">Quote from the founder</p>
           <BlushRule className="mt-5" />
           <div className="mt-9 space-y-8">
             {QUOTES.map((quote) => (
@@ -330,7 +326,7 @@ export function PressKitPage() {
           </h2>
           <p className="text-muted-foreground mx-auto mt-5 max-w-xl text-[0.92rem] leading-relaxed md:text-base">
             Abenaa is available for founder profiles, panels, podcasts and expert commentary on women
-            in AI, reinvention after job loss, and building a business with AI tools.
+            in AI, entrepreneurship, professional development, and building a business with AI tools.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Button variant="lux" size="lg" asChild>

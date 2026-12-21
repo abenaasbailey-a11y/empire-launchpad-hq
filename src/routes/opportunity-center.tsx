@@ -1,7 +1,7 @@
 import { createFileRoute, Link, stripSearchParams, useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { queryOptions, useMutation, useQuery, useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
-import { zodValidator, fallback } from "@tanstack/zod-adapter";
+import { fallback } from "@tanstack/zod-adapter";
 import { z } from "zod";
 import { useServerFn } from "@tanstack/react-start";
 import { ArrowRight, Heart, Lock, RefreshCw, Search, Sparkles } from "lucide-react";
@@ -41,9 +41,16 @@ const searchSchema = z.object({
 });
 
 export const Route = createFileRoute("/opportunity-center")({
-  validateSearch: zodValidator(searchSchema),
+  validateSearch: searchSchema,
   search: {
-    middlewares: [stripSearchParams({ q: "", category: "All", level: "All", view: "all" })],
+    middlewares: [
+      stripSearchParams<z.infer<typeof searchSchema>>({
+        q: "",
+        category: "All",
+        level: "All",
+        view: "all",
+      }),
+    ],
   },
   loader: ({ context }) => context.queryClient.ensureQueryData(hustlesQuery),
   component: OpportunityCenter,
