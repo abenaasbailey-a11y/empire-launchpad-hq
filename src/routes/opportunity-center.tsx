@@ -57,7 +57,7 @@ export const Route = createFileRoute("/opportunity-center")({
   errorComponent: ({ error }) => (
     <Section>
       <p role="alert" className="text-muted-foreground text-sm">
-        The Opportunity Center could not load right now. {error.message}
+        The Opportunity Center could not load right now. {error instanceof Error ? error.message : ""}
       </p>
     </Section>
   ),
