@@ -8,8 +8,6 @@ import blush from "@/assets/press/blush.png.asset.json";
 import lifestyle from "@/assets/press/lifestyle.png.asset.json";
 import crownMark from "@/assets/crown-mark-transparent.png";
 import pressKitZip from "@/assets/press/her-empire-era-press-kit.zip.asset.json";
-import magazineCover from "@/assets/press/d-mars-2021-magazine-cover.png.asset.json";
-import magazineFeature from "@/assets/press/abenaa-bailey-d-mars-2021-feature.png.asset.json";
 
 const PHOTOS = [
   {
@@ -190,52 +188,6 @@ export function PressKitPage() {
                 </p>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="recognition-heading" className="border-border/60 border-t">
-        <div className="mx-auto w-full max-w-6xl px-5 py-14 md:px-10 md:py-20">
-          <p className="eyebrow eyebrow-blush">Abenaa Bailey, M.Ed.</p>
-          <h2 id="recognition-heading" className="font-display mt-4 text-2xl leading-snug font-light md:text-4xl">
-            Awards &amp; Recognition
-          </h2>
-          <GoldRule className="mt-6" />
-          <ul className="mt-9 grid gap-x-10 gap-y-7 md:grid-cols-2">
-            <li className="border-border/50 border-t pt-5">
-              <h3 className="font-display text-lg leading-snug font-light md:text-xl">2021 Top 50 Black Professionals &amp; Entrepreneurs of Texas Honoree</h3>
-              <p className="text-muted-foreground mt-3 text-[0.9rem] leading-relaxed">d-mars.com (9th Edition), Houston, Texas — featured on pages 90–91.</p>
-            </li>
-            <li className="border-border/50 border-t pt-5">
-              <h3 className="font-display text-lg leading-snug font-light md:text-xl">Bring Awareness to Domestic Violence award</h3>
-              <p className="text-muted-foreground mt-3 text-[0.9rem] leading-relaxed">Couture Lifestyle Magazine.</p>
-            </li>
-            <li className="border-border/50 border-t pt-5">
-              <h3 className="font-display text-lg leading-snug font-light md:text-xl">Texas House Resolution (2014)</h3>
-              <p className="text-muted-foreground mt-3 text-[0.9rem] leading-relaxed">From former Texas House Representative Sylvester Turner, for helping women get back on their feet through the Texas Women's Society.</p>
-            </li>
-            <li className="border-border/50 border-t pt-5">
-              <h3 className="font-display text-lg leading-snug font-light md:text-xl">Honorary advisor — 2021</h3>
-              <p className="text-muted-foreground mt-3 text-[0.9rem] leading-relaxed">Selected as honorary advisor with The Hartford's Insurance Network Inner Circle Community.</p>
-            </li>
-            <li className="border-border/50 border-t pt-5">
-              <h3 className="font-display text-lg leading-snug font-light md:text-xl">Advisory board — January 2015</h3>
-              <p className="text-muted-foreground mt-3 text-[0.9rem] leading-relaxed">Served on the advisory board of Changing the Face of Houston.</p>
-            </li>
-          </ul>
-          <div className="mt-12 grid items-start gap-8 md:grid-cols-[0.7fr_1.3fr]">
-            <figure className="min-w-0">
-              <a href={magazineCover.url} target="_blank" rel="noopener noreferrer" className="block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
-                <img src={magazineCover.url} alt="d-mars.com 2021 Top 50 Black Professionals & Entrepreneurs magazine cover, 9th Edition" width={1122} height={1402} loading="lazy" className="border-gold/30 h-auto w-full rounded-sm border" />
-              </a>
-              <figcaption className="text-muted-foreground mt-4 text-[0.82rem] leading-relaxed">d-mars.com — 2021, 9th Edition. Select the cover to view the original image.</figcaption>
-            </figure>
-            <figure className="min-w-0">
-              <a href={magazineFeature.url} target="_blank" rel="noopener noreferrer" className="block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
-                <img src={magazineFeature.url} alt="Abenaa Bailey's d-mars.com 2021 honoree feature and congratulatory spread, pages 90–91" width={1536} height={1024} loading="lazy" className="border-gold/30 h-auto w-full rounded-sm border" />
-              </a>
-              <figcaption className="text-muted-foreground mt-4 text-[0.82rem] leading-relaxed">Abenaa Bailey's honoree feature — pages 90–91. Select the spread to read it at full size.</figcaption>
-            </figure>
           </div>
         </div>
       </section>
